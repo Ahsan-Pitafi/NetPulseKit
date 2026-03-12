@@ -8,7 +8,7 @@ latency probes, and estimated packet loss based on rolling probe failures.
   DESC
   s.homepage         = "https://github.com/Ahsan-Pitafi/NetPulseKit"
   s.license          = { :type => "MIT", :file => "LICENSE" }
-  s.author           = { "Ahsan Iqbal" => "58457086+Ahsan-Pitafi@users.noreply.github.com" }
+  s.author           = { "Ahsan Iqbal" => "ahsan.iqbal.pitafi@gmail.com" }
   s.source           = { :git => "https://github.com/Ahsan-Pitafi/NetPulseKit.git", :tag => s.version.to_s }
 
   s.ios.deployment_target = "15.0"
