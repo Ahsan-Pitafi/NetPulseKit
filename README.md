@@ -1,5 +1,10 @@
 # NetPulseKit
 
+[![Swift Package Manager](https://img.shields.io/badge/SwiftPM-compatible-brightgreen)](https://github.com/Ahsan-Pitafi/NetPulseKit)
+[![CocoaPods Version](https://img.shields.io/cocoapods/v/NetPulseKit.svg)](https://cocoapods.org/pods/NetPulseKit)
+[![CocoaPods Platforms](https://img.shields.io/cocoapods/p/NetPulseKit.svg)](https://cocoapods.org/pods/NetPulseKit)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 NetPulseKit is a lightweight iOS Swift Package that monitors network quality in real time.
 
 It combines real signals available to normal iOS apps:
