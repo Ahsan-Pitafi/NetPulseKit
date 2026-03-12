@@ -23,24 +23,29 @@ NetPulseKit does **not** claim exact OS-reported packet loss or jitter telemetry
 
 In Xcode:
 1. `File` → `Add Packages...`
-2. Enter your repository URL
+2. Enter `https://github.com/Ahsan-Pitafi/NetPulseKit.git`
 3. Add `NetPulseKit` to your target
 
 Or in `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/your-org/NetPulseKit.git", from: "1.0.0")
+    .package(url: "https://github.com/Ahsan-Pitafi/NetPulseKit.git", from: "1.0.0")
 ],
 targets: [
     .target(
         name: "YourApp",
-        dependencies: ["NetPulseKit"]
+        dependencies: [
+            .product(name: "NetPulseKit", package: "NetPulseKit")
+        ]
     )
 ]
 ```
 
 ## Installation (CocoaPods)
+
+`NetPulseKit` is available on CocoaPods:
+https://cocoapods.org/pods/NetPulseKit
 
 Add this to your `Podfile`:
 
